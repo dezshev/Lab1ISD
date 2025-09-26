@@ -4,10 +4,10 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.stream.Collectors;
 
-public class FlightServiceFlightService {
+public class FlightService {
     private List<Flight> flights;
 
-    public FlightService() {
+    public void FlightService() {
         this.flights = new ArrayList<>();
     }
 
