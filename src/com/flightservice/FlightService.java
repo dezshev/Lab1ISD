@@ -7,7 +7,7 @@ import java.util.stream.Collectors;
 public class FlightService {
     private List<Flight> flights;
 
-    public void FlightService() {
+    public FlightService() {
         this.flights = new ArrayList<>();
     }
 
